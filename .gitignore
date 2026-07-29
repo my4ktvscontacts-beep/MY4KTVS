@@ -1,0 +1,22 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+
+# scratch working files
+.tmp_blog_batches/
+.claude/
+
+# raw source assets kept locally, not used by the build
+4K/
+video/
+film movies/
+VIDEO FINLAND.mp4
+0.png
+cup.png
+suo.jpg
